@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.sistemavendas.app",
+  "appName": "Sistema de Vendas",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
